@@ -1,0 +1,48 @@
+/* Couleurs : à changer quand l’église aura choisi les siennes */
+:root {
+  --fond: #ffffff;
+  --texte: #1f2430;
+  --principale: #1e3a6e;
+  --reserve: #e8ebf2;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #161a22;
+    --texte: #eceef3;
+    --principale: #9db7f0;
+    --reserve: #2a303c;
+  }
+}
+
+body {
+  margin: 0 auto;
+  max-width: 45rem;
+  padding: 1rem;
+  font-family: Georgia, serif;
+  line-height: 1.6;
+  background: var(--fond);
+  color: var(--texte);
+}
+
+h1, h2, a { color: var(--principale); }
+
+nav {
+  display: flex;
+  flex-wrap: wrap; /* les liens passent à la ligne sur téléphone */
+  gap: 1rem;
+}
+
+section, footer { margin-top: 2.5rem; }
+
+/* Emplacements réservés aux images et au logo */
+.reserve {
+  display: grid;
+  place-items: center;
+  border: 2px dashed var(--principale);
+  background: var(--reserve);
+}
+
+.logo { width: 5rem; height: 5rem; }
+.photo { height: 12rem; margin-top: 1rem; }
